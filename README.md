@@ -40,8 +40,8 @@ Block error rate (BLER) is the fraction of messages decoded wrongly. With 10,000
 
 | | |
 |---|---|
-| ![BLER, M = 4](images/bler_M4.png) | ![BLER, M = 16](images/bler_M16.png) |
-| ![BLER, M = 256](images/bler_M256.png) | ![Learned constellation, M = 4, R = 1](images/constellation_M4.png) |
+| ![BLER, M = 4](Images/bler_M4.png) | ![BLER, M = 16](Images/bler_M16.png) |
+| ![BLER, M = 256](Images/bler_M256.png) | ![Learned constellation, M = 4, R = 1](Images/constellation_M4.png) |
 
 BLER at selected Eb/N0 values:
 
@@ -70,13 +70,13 @@ BLER at selected Eb/N0 values:
 
 The linear autoencoder is applied to real data: the **128 ASCII characters** (M = 128, k = 7 bits) sent over **n = 4** channel uses, a rate of R = 1.75 bits per channel use. It is trained at 7 dB on 128,000 samples (1,000 per character) and evaluated using the symbol (character) error rate and bit error rate, compared with the theoretical performance of 128-QAM and 128-PSK.
 
-![SER and BER for ASCII transmission](images/ascii_ser_ber.png)
+![SER and BER for ASCII transmission](Images/ascii_ser_ber.png)
 
 - The character error rate falls from 7.2% at 7 dB to 0.5% at 10 dB, and no errors were measured from 14 dB.
 - At 10 dB, the test sentence *"Hello! This message was sent through a noisy channel by an autoencoder."* was received with no errors.
 - A sampled sine wave, quantized to 128 levels and sent as ASCII characters, was received with no errors at 14 dB:
 
-![Sine wave sent through the autoencoder](images/ascii_sine.png)
+![Sine wave sent through the autoencoder](Images/ascii_sine.png)
 
 Note that 128-QAM and 128-PSK send each character in one complex symbol (2 real channel uses), while the autoencoder uses 4, so they are shown as references rather than an equal comparison.
 
@@ -88,7 +88,7 @@ Note that 128-QAM and 128-PSK send each character in one complex symbol (2 real 
 ├── 03_mpsk_baseline.ipynb             # set M in the configuration cell
 ├── 04_compare_bler.ipynb              # plots all saved results together
 ├── 05_ascii_text_transmission.ipynb   # extension: sending text
-├── images/                            # result plots used in this README
+├── Images/                            # result plots used in this README
 └── README.md
 ```
 
