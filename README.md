@@ -111,6 +111,6 @@ No dataset is needed: all messages are generated randomly. Each configuration ta
 
 ## Authors
 
-- **M. Lekshmi Nair**: [GitHub](https://github.com/your-username) · [LinkedIn](https://www.linkedin.com/in/your-profile)
-- **K. Sathvik Kamath**: [GitHub](https://github.com/coauthor-username)
+- **M. Lekshmi Nair**: [GitHub](https://github.com/MLekshmiNair)
+- **K. Sathvik Kamath**
 - **Ameenudeen P. E.**
